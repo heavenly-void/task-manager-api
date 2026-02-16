@@ -1,0 +1,16 @@
+[
+  {
+    "id": "08083cca-4d05-4865-b56a-5e49b652db34",
+    "name": "helios",
+    "email": "helios@gmail.com",
+    "password": "$2b$10$esyPyw3D/PdH.TC1D2CESuRr2w0ePdaHFw7tKx7sOtAvletc3Iwbi",
+    "createdAt": "2026-02-14T10:27:29.341Z"
+  },
+  {
+    "id": "0bc80789-6507-4122-83d8-608862164007",
+    "name": "souma",
+    "email": "souma@gmail.com",
+    "password": "$2b$10$Pv3Ld5pajjTjTf0wDReUh.1e2CKcsqU4brUmC0RiXr9Epg/noOP.S",
+    "createdAt": "2026-02-16T00:25:35.150Z"
+  }
+]
